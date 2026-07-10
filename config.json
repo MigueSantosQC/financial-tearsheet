@@ -1,0 +1,22 @@
+{
+  "_comment": "Judgment lives here, not in code. Thresholds = the adverse year-on-year move big enough that you would ask the client about it. Units match each ratio's format: percentages as decimals (0.01 = 1pp), ratios in x, days in days, money in millions.",
+  "flag_thresholds": {
+    "Revenue growth": -0.02,
+    "Net income growth": -0.05,
+    "Gross margin": -0.01,
+    "EBITDA margin": -0.01,
+    "EBIT margin": -0.01,
+    "Net margin": -0.01,
+    "Return on equity": -0.02,
+    "Current ratio": -0.15,
+    "Quick ratio": -0.15,
+    "Cash + ST investments": -1500,
+    "Inventory days": 8,
+    "Receivable days": 5,
+    "Equity / assets": -0.03
+  },
+  "scenarios": {
+    "downside": { "growth_delta": -0.05, "margin_delta": -0.010 },
+    "upside":   { "growth_delta":  0.035, "margin_delta":  0.005 }
+  }
+}

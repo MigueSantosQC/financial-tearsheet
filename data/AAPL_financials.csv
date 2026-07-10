@@ -1,0 +1,21 @@
+item,FY2023,FY2024,FY2025
+company,Apple Inc.,,
+ticker,AAPL,,
+currency,USD,,
+unit,millions,,
+source,Yahoo Finance via yfinance - verify against filed accounts,,
+fiscal_year_end,2023-09-30,2024-09-30,2025-09-30
+revenue,383285,391035,416161
+gross_profit,169148,180683,195201
+ebitda,125820,134661,144748
+ebit,114301,123216,133050
+net_income,96995,93736,112010
+total_assets,352583,364980,359241
+equity,62146,56950,73733
+non_current_liabilities,145129,131638,119877
+current_assets,143566,152987,147957
+current_liabilities,145308,176392,165631
+inventories,6331,7286,5718
+receivables,29508,33410,39777
+cash,29965,29943,35934
+short_term_investments,31590,35228,18763

@@ -1,0 +1,2 @@
+reportlab>=4.0
+yfinance>=0.2.40  # optional, only for --ticker fetch

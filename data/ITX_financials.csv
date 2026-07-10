@@ -1,0 +1,21 @@
+item,FY2023,FY2024,FY2025
+company,"Industria de Diseño Textil, S.A. (Inditex)",,
+ticker,ITX.MC,,
+currency,EUR,,
+unit,millions,,
+source,"Inditex FY2023-FY2025 results releases (inditex.com); EBITDA/EBIT rounded to €0.1bn per press release",,
+fiscal_year_end,2024-01-31,2025-01-31,2026-01-31
+revenue,35947,38632,39868
+gross_profit,20768,22342,23243
+ebitda,9900,10700,11300
+ebit,6900,7600,8000
+net_income,5381,5866,6222
+total_assets,32735,34714,35638
+equity,,19676,20395
+non_current_liabilities,,4851,5071
+current_assets,16016,16356,15691
+current_liabilities,,10187,10172
+inventories,2966,3321,3249
+receivables,1038,1088,1166
+cash,7007,6382,5276
+short_term_investments,4415,5120,5684
